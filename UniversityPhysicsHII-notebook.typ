@@ -463,5 +463,262 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
 ]
 
 #proposition[强度][
-  $ I = overline(S) = 1/2 sqrt(epsilon / mu) E_0^2 $
+  $ I = overline(S) = 1/2 E_0 H_0 = 1/2 sqrt(epsilon / mu) E_0^2 $
+]
+
+= 光的干涉
+== 光波的相干叠加
+#proposition[相干叠加][
+  $ I = I_1 + I_2 + 2 sqrt(I_1 I_2) cos Delta phi $
+]
+#proposition[非相干叠加][
+  $ I = I_1 + I_2 $
+]
+
+== 双缝干涉
+#proposition[双缝干涉][
+  $ delta = d x / L $
+  $ Delta x = L/d lambda $
+  $ I = 4 I_0 cos^2 (pi/lambda d sin theta) $
+]
+#definition[对比度][
+  $ V = (I_max - I_min) / (I_max + I_min) $
+]
+#definition[光程][
+  $ n x $
+  $ Delta phi = (2 pi)/lambda n x $
+  $ Delta t = (n x)/c $
+]
+#theorem[费马原理][
+
+  光从空间一点到另一点是沿着时间/光程为极值的路径传播的
+]
+#definition[空间相干性][
+
+  光源宽度为$b$，能产生干涉条纹的$b$的最大值的情形为边缘线光源的第$1$级暗纹与中部线光源的中央明纹重合。产生干涉条纹的条件为
+
+  $ b<(l lambda)/d $
+
+  #definition[相干间隔][
+    $ d_0 = l/b lambda $
+  ]
+  相干间隔越大，空间相干性越好
+]
+#definition[时间相干性][
+
+  $Delta x$：光波列真空中长度
+
+  $lambda$：中心波长
+
+  $Delta lambda$：谱线宽度
+
+  $ Delta x = lambda^2 / (Delta lambda) $
+
+  #definition[相干长度][
+    $ delta_m = Delta x $
+  ]
+  #definition[相干时间][
+    $ tau = delta_m / c $
+  ]
+  相干长度，相干时间越大，时间相干性越好
+]
+== 薄膜的等倾干涉
+#proposition[等倾干涉][
+  $ delta = 2 e n_2 cos gamma (+ lambda / 2) = 2 e sqrt(n_2^2 - n_1^2 sin^2 i) (+lambda/2) $
+  $ abs(Delta gamma) = lambda / (2 n_2 e sin gamma) $
+  内环级次高，内疏外密
+]
+== 薄膜的等厚干涉
+#proposition[等厚干涉][
+  $ delta = 2 n_2 e (+ lambda / 2) $
+  #proposition[劈尖干涉][
+    $ Delta e = lambda / (2 n_2) $
+    $ Delta x = lambda / (2 n_2 theta) $
+  ]
+  #proposition[牛顿环][
+    $ e = r^2 / (2 R) $
+    $ Delta r = sqrt((R lambda)/n)(sqrt(K+1) - sqrt(K)) $
+    外环级次高，内疏外密
+  ]
+]
+== 迈克尔逊干涉仪
+#proposition[用迈克尔逊干涉仪测量波长差][
+
+  - 清晰$->$模糊
+    $ 2 Delta t cos theta_i = Delta k lambda_1 = (Delta k - 1/2) lambda_2 $
+    $ Delta k = overline(lambda) / (2 Delta lambda) $
+  - 清晰$->$模糊$->$清晰
+    $ 2 Delta t' cos theta_i = Delta k' lambda_1 = (Delta k' - 1) lambda_2 $
+    $ Delta k' = overline(lambda) / (Delta lambda) $
+]
+= 光的衍射
+== 夫琅禾费单缝衍射
+#proposition[单缝衍射][
+  $ beta = pi/lambda a sin theta $
+  $ I = I_0 ((sin beta)/beta)^2 $
+  - 暗纹
+    $ a sin theta = plus.minus k lambda, k = 1, 2, dots $
+    $ x = f tan theta = plus.minus k (f lambda)/a $
+  - 次级明纹
+    $ tan beta = beta $
+  - 条纹宽度
+    - 中央明纹
+      $ Delta x_0 = 2 (f lambda)/a $
+    - 次级明纹
+      $ Delta x = (f lambda)/a $
+]
+#proposition[双缝干涉&单缝衍射][
+  $ I = 4 I_0 ((sin beta)/beta)^2 cos^2(pi / lambda d sin theta) $
+  - 明纹
+    $ d sin theta = plus.minus k lambda, k = 0, 1, dots $
+  - 暗纹
+    $ d sin theta = plus.minus k'/2 lambda, k' != 2 k $
+    $ a sin theta = plus.minus n lambda, n = 1, 2, dots $
+  - 缺级
+    $ k = plus.minus d/a n, n = 1, 2, dots $
+]
+== 光栅衍射
+#proposition[多缝干涉][
+  $ alpha = pi/lambda d sin theta $
+  $ I = I_0 ((sin N alpha)/(sin alpha))^2 $
+  - 主极大
+    $ d sin theta = plus.minus k lambda, k = 0, 1, dots $
+  - 暗纹
+    $ d sin theta = plus.minus k'/N lambda, k' != k N $
+]
+#proposition[光栅衍射][
+  $ I = I_0 ((sin beta)/beta)^2 ((sin N alpha)/(sin alpha))^2 $
+  - 主极大
+    $ d sin theta = plus.minus k lambda, k = 0, 1, dots $
+  - 暗纹
+    $ d sin theta = plus.minus k'/N lambda, k' != k N $
+    $ a sin theta = plus.minus n lambda, n = 1, 2, dots $
+  - 缺级
+    $ k = plus.minus d/a n, n = 1, 2, dots $
+]
+#proposition[斜入射光栅方程][
+  $ d (sin theta + sin i) = plus.minus k lambda, k = 0, 1, dots $
+  $i$与$theta$在法线同侧时同号
+]
+
+== 光学仪器的分辨本领
+#proposition[夫琅禾费圆孔衍射][
+
+  圆孔孔径为$D$，第一级暗环对应的衍射角为$theta_1$，$theta_1$也是爱里斑半径对透镜光心所张角度
+  $ D sin theta_1 = 1.22 lambda $
+]
+#definition[光学仪器的分辨本领][
+  #definition[恰能分辨][
+    一个像斑的中心恰好落在另一像斑的边缘
+  ]
+  #definition[最小分辨角][
+    $ delta theta = theta_1 = 1.22 lambda/D $
+  ]
+  #definition[分辨本领
+  ][
+    $ R = 1/ (delta theta) = D / (1.22 lambda) $
+  ]
+]
+#definition[谱线的半角宽度][主极大到最邻近暗纹的角宽度
+
+  光栅光谱的第$k$级主极大半角宽度
+  $ Delta theta_"hw" = lambda / (N d cos theta_k) $
+]
+#definition[光栅的分辨本领][
+  #definition[恰能分辨][$lambda+Delta lambda$的$k$级主极大与$lambda$的最近邻极小相重合
+    $ k Delta lambda = lambda / N $
+  ]
+  #definition[色分辨本领][$ R = lambda / (Delta lambda) = k N, k != 0 $]
+  #definition[角色散本领][$ D = (d theta)/(d lambda) = k/(d cos theta) $]
+]
+== X 射线衍射
+#proposition[布喇格公式][
+
+  散射光干涉加强条件：
+  $ 2 d sin Phi = k lambda, k = 1, 2, dots $
+]
+= 光的偏振
+== 偏振光和自然光
+#definition[线偏振光][$2$个相互垂直，同频率，同相位（或相位差为$pi$）的线偏振光]
+#definition[圆偏振光 椭圆偏振光][$2$个相互垂直，同频率，相位差确定的线偏振光]
+#definition[自然光][$2$个相互垂直，等幅，不相干的线偏振光]
+#definition[部分偏振光][自然光和线偏振光]
+#definition[偏振度][
+  $ P = (I_max - I_min) / (I_max + I_min) $
+]
+== 马吕斯定律
+#theorem[马吕斯定律][
+  $ I = I_0 cos^2 alpha $
+  自然光入射，
+  $ I = I_0/2 $
+]
+== 反射光和折射光的偏振
+#theorem[布儒斯特定律][
+
+  大部分反射光偏振方向垂直于入射面，大部分折射光偏振方向平行于入射面
+
+  当入射角等于布儒斯特角$i_b$时，反射光成为线偏振光
+
+  $ i_b + gamma = pi/2 $
+  $ tan i_b = n_2 / n_1 $
+]
+== 光的双折射
+#definition[主平面][光的传播方向与光轴构成的平面
+]
+#definition[主截面][光轴和法线构成的平面]
+#proposition[][
+  $o$光和$e$光振动方向相互垂直
+  - $o$光光矢量垂直于$o$光主平面，垂直于光轴
+  - $e$光光矢量平行于$e$光主平面
+]
+#proposition[][
+  - $o$光波阵面为球面，任意方向为$v_o$
+  - $e$光波阵面为旋转椭球面，光轴方向为$v_o$，垂直于光轴方向为$v_e$
+]
+#definition[正晶体 负晶体][
+  - 正晶体：$v_e < v_o, n_e > n_o$，椭球在球内（瘦）
+  - 负晶体：$v_e > v_o, n_e < n_o$，椭球在球外（胖）
+]
+== 偏振棱镜
+#proposition[尼科耳棱镜][
+  偏振化方向与主截面平行
+]
+== 波片
+#proposition[波片][
+  $ delta = abs(n_o - n_e) d $
+  $ Delta phi = phi_e - phi_o = (2 pi)/lambda (n_o d - n_e d) $
+]
+#proposition[四分之一波片][
+  $ delta = lambda/4, abs(Delta phi) = pi/2 $
+  从线偏振光获得正椭圆偏振光（或相反）
+]
+#proposition[二分之一波片][
+  $ delta = lambda/2, abs(Delta phi) = pi $
+  使线偏振光振动面转过$2 alpha$，使圆偏振光转动方向反向
+]
+#proposition[全波片][
+  $ delta = lambda, abs(Delta phi) = 2 pi $
+  不改变偏振状态，只增加光程差
+]
+
+== 偏振光的检验
+#strategy[自然光 部分偏振光 线偏振光][
+
+  通过偏振片，旋转偏振片
+  - $I$不变，自然光
+  - $I$变，有消光，线偏振光
+  - $I$变，无消光，部分偏振光
+
+  以$i_b$入射到界面上，保持$i = i_b$不变，以入射线为轴旋转界面，观察反射光
+  - $I$不变，自然光
+  - $I$变，有消光，线偏振光
+  - $I$变，无消光，部分偏振光
+]
+
+#strategy[自然光 部分偏振光 正椭圆偏振光][
+
+  通过$lambda/4$波片与偏振片，旋转偏振片
+  - $I$不变，自然光
+  - $I$变，有消光，正椭圆偏振光
+  - $I$变，无消光，部分偏振光
 ]
