@@ -9,6 +9,7 @@
   author: "Closure",
   figure-index: (enabled: true),
 )
+#set math.equation(numbering: none)
 
 = 静电场
 == 重要结论
