@@ -723,3 +723,134 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
   - $I$变，有消光，正椭圆偏振光
   - $I$变，无消光，部分偏振光
 ]
+
+= 量子力学基础
+== 黑体辐射与普朗克的能量子假设
+#definition[单色辐出度][
+  $ M_lambda (T) = (d E_lambda)/(d lambda) $
+]
+#definition[辐出度][
+  $ M(T) = integral_0^(infinity) M_lambda (T) d lambda $
+]
+#definition[吸收比][
+  $ alpha(T) = E^"吸收"/E^"入射" $
+]
+#definition[单色吸收比][
+  $ alpha(lambda, T) = E^"吸收"_lambda/E^"入射"_lambda $
+]
+#definition[反射比][
+  $ r(T) = E^"反射"/E^"入射" $
+]
+
+#definition[单色反射比][
+  $ r(lambda, T) = E^"反射"_lambda/E^"入射"_lambda $
+]
+
+#proposition[][
+
+  不透明物体，
+  $ alpha(T) + r(T) = 1 $
+  $ alpha(lambda, T) + r(lambda, T) = 1 $
+]
+
+#theorem[基尔霍夫定律][
+  $ (M_1(lambda,T))/(alpha_1(lambda, T)) = (M_2(lambda,T))/(alpha_2(lambda, T)) = dots = M_0(lambda, T) $
+]
+#theorem[斯特藩-玻尔兹曼定律][
+  $ M(T) = sigma T^4 $
+]
+#theorem[维恩位移定律][
+  $ T lambda_m = b $
+]
+
+== 光电效应和爱因斯坦的光子理论
+#theorem[光电效应方程][
+  $ e U_c = 1/2 m v^2 = h nu - A = h nu - h nu_0 $
+]
+== 玻尔的氢原子理论
+#definition[波数][
+  $ tilde(nu) = 1/lambda = nu / c $
+]
+#proposition[里德伯公式][
+  $ tilde(nu) = R_H (1/m^2 - 1/n^2) = (m e^4)/(8 epsilon_0^2 h^3 c)(1/m^2 - 1/n^2) $
+]
+
+#theorem[玻尔假设][
+  + 定态条件
+  + 频率条件 $ h nu = E_n - E_m $
+  + 角动量量子化条件 $ m v r = n planck $
+]
+
+#proposition[氢原子][
+  $ r_n = (n^2 epsilon_0 h^2)/(pi m e^2) = n^2 r_1 $
+  $ E_n = - (m e^4)/(8 epsilon_0^2 h^2 n^2) = E_1 / n^2 $
+  $E_1 = -13.6 "eV"$
+]
+
+== 微观粒子的波动性
+#theorem[德布罗意假设][
+  $ E = h nu = planck omega $
+  $ arrow(p) = h/lambda arrow(n) = planck k arrow(n) $
+]
+#theorem[物质波][
+  $ Psi(arrow(r), t) = A e^(i/planck (arrow(p) dot arrow(r) - E t)) $
+]
+
+== 波函数及其统计解释
+#proposition[概率密度][
+  $ rho(arrow(r), t) = abs(Psi(arrow(r), t))^2 = Psi(arrow(r), t)^* Psi(arrow(r), t) $
+]
+#theorem[量子态的叠加原理][
+  $ Psi(arrow(r), t) = c_1 Psi_1 (arrow(r), t) + c_2 Psi_2 (arrow(r), t) $
+]
+== 不确定关系
+#theorem[位置与动量的不确定关系][
+  $ Delta x Delta p_x >= planck/2 $
+]
+#theorem[能量与时间的不确定关系][
+  $ Delta E Delta t >= planck/2 $
+]
+== 薛定谔方程
+#definition[算符][
+  $ chevron(Q) = integral_(-infinity)^(+infinity) Psi^* (x, t) [hat(Q) Psi(x, t)] d x $
+]
+#proposition[常用算符][
+  $ hat(arrow(p)) = - i planck nabla $
+  $ hat(arrow(r)) = arrow(r) $
+  $ hat(T) = - planck^2 / (2 m) nabla^2 $
+  $ hat(F) (arrow(r), arrow(p)) = F(hat(arrow(r)), hat(arrow(p))) $
+]
+#definition[哈密顿算符][
+  $ hat(H) = -planck^2/(2 m) nabla^2 + U(arrow(r), t) $
+]
+#theorem[薛定谔方程][
+  $ i planck partial/(partial t) Psi(arrow(r), t) = hat(H) Psi(arrow(r), t) $
+]
+#theorem[定态薛定谔方程][
+  $ hat(H) psi(arrow(r)) = E psi(arrow(r)) $
+]
+#proposition[定态波函数][
+  $ Psi(arrow(r), t) = psi(arrow(r)) e^(-i/planck E t) $
+]
+== 一维定态问题
+#proposition[一维薛定谔方程的定解问题][
+  $ Psi(x, t) = sum_(n=1)^infinity c_n e^(-(i E_n t)/planck) psi_n (x) $
+  $ phi(x) = Psi(x, t=0) = sum_(n=1)^infinity c_n psi_n (x) $
+  若${psi_n (x)}$为正交归一函数集，
+  $ c_l = integral phi(x) psi_l^* (x) d x $
+]
+#proposition[量子力学关于测量的基本假设][
+  $ chevron(Q) = sum_n abs(c_n)^2 q_n $
+  测量时坍缩到一个本征态上，测量值为本征值，坍缩概率为$abs(c_n)^2$
+]
+
+#proposition[一维无限深方势阱][
+  $ U(x) = cases(0 quad& 0<=x<=a, infinity quad& x<0"或"x>a) $
+  $ E_n = (n^2 planck^2 pi^2)/(2 m a^2) $
+  $ psi_n (x) = cases(sqrt(2/a) sin ((n pi x)/a) quad& 0<=x<=a, 0 quad& x<0"或"x>a) $
+]
+#proposition[一维谐振子][
+  $ U(x) = 1/2 k x^2 = 1/2 m omega^2 x^2 $
+  $ E_n = (n+1/2) planck omega = (n+1/2) h nu $
+]
+
