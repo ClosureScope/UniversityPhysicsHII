@@ -96,7 +96,7 @@
 ]
 
 #proposition[柱形电容器][
-  $ C = (2 pi epsilon_0) / ln(R_2 / R_1) $
+  $ C = (2 pi epsilon_0 l) / ln(R_2 / R_1) $
 ]
 
 #proposition[串联][
@@ -811,7 +811,7 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
   $ Delta E Delta t >= planck/2 $
 ]
 == 薛定谔方程
-#definition[算符][
+#proposition[平均值][
   $ chevron(Q) = integral_(-infinity)^(+infinity) Psi^* (x, t) [hat(Q) Psi(x, t)] d x $
 ]
 #proposition[常用算符][
