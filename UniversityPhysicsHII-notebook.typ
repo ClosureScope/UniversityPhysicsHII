@@ -76,7 +76,10 @@
   + 导体内各处电势相同
   + 电荷只分布在导体表面上
 ]
+#proposition[导体球壳][
 
+  静电平衡时，导体球壳内表面电荷与空腔内电荷大小相等，符号相反
+]
 #theorem[导体表面电荷与表面外侧电场的关系][
   $ arrow(E) = sigma/epsilon_0 arrow(e)_n $
   #note[][$sigma$与曲率正相关]
@@ -264,7 +267,7 @@ $ arrow(E) = arrow(E)_0 + arrow(E)^' $
 ]
 
 #theorem[安培力的功][稳恒磁场，稳恒电流
-  $ A = I (Phi_2 - Phi_1) $
+  $ A = I Delta Phi $
 ]
 == 带电粒子的运动
 #theorem[洛伦兹力][
@@ -345,7 +348,7 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
 ]
 
 #proposition[通过电荷量][
-  $ q = 1/R abs(Phi_2 - Phi_1) $
+  $ q = abs(Delta Phi)/R $
 ]
 == 动生电动势
 #theorem[动生电动势][
@@ -529,6 +532,7 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
   $ abs(Delta gamma) = lambda / (2 n_2 e sin gamma) $
   内环级次高，内疏外密
 ]
+#note[][光从光疏介质射向光密介质，反射光有半波损失]
 == 薄膜的等厚干涉
 #proposition[等厚干涉][
   $ delta = 2 n_2 e (+ lambda / 2) $
