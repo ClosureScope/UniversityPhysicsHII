@@ -858,3 +858,36 @@ $ arrow(B) = arrow(B)_0 + arrow(B)^' $
   $ E_n = (n+1/2) planck omega = (n+1/2) h nu $
 ]
 
+== 角动量和氢原子
+#proposition[角动量][
+  $ arrow(L) = arrow(r) times hat(arrow(p)) = - i planck (arrow(r) times nabla) $
+  $ L_x = y hat(p_z) - z hat(p_y) $
+  $ L_y = z hat(p_x) - x hat(p_z) $
+  $ L_z = x hat(p_y) - y hat(p_x) $
+  $ L^2 = L_x^2 + L_y^2 + L_z^2 $
+]
+#proposition[氢原子][
+
+  $ psi_(n l m_l)(r, theta, phi) = R_(n l)(r) Y_(l m_l)(theta, phi) $
+  主量子数：$n = 1, 2, 3, dots$
+
+  角量子数：$l = 0, 1, dots, n - 1$
+
+  磁量子数：$m_l = -l, -l + 1, dots, 0, dots, l - 1, l$
+  $ E_n = - m_e/(2 planck^2 n^2) (e^2/(4 pi epsilon_0))^2 approx -13.6/n^2 "eV" $
+  $ L = sqrt(l(l + 1)) planck $
+  $ L_z = m_l planck $
+]
+#proposition[电子的自旋][
+
+  自旋量子数：$s = 1/2$
+
+  自旋磁量子数：$m_s = plus.minus 1/2$
+  $ S = sqrt(s(s + 1)) planck = sqrt(3)/2 planck $
+  $ S_z = m_s planck = plus.minus 1/2 planck $
+]
+#proposition[多电子原子][
+
+  同一主壳层可能容纳的最多电子数
+  $ N_n = sum_(l=0)^(n-1) 2 (2 l + 1) = 2 n^2 $
+]
